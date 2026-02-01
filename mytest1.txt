@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 add new line 1；
+=======
+add new line;
+>>>>>>> feature2
